@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+tfplan
+*.tfplan
+
+# AWS private keys
+*.pem
+*.key
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Terraform backups
+terraform-state-backup*
